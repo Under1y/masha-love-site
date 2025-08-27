@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Маша, я люблю тебя! ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Анимированная открытка при входе -->
+    <div id="welcome-card" class="welcome-card">
+        <div class="card-content">
+            <div class="heart-beat">❤️</div>
+            <h1 class="main-title">Маша</h1>
+            <p class="love-message">Ты - самое прекрасное, что случилось в моей жизни</p>
+            <p class="love-message">Каждый день с тобой - это подарок судьбы</p>
+            <button id="open-heart" class="open-heart-btn">Открыть сердце</button>
+        </div>
+    </div>
+
+    <!-- Основной контент -->
+    <div id="main-content" class="main-content hidden">
+        <header class="header">
+            <h1 class="site-title">Маша, я люблю тебя! ❤️</h1>
+            <p class="subtitle">Сайт о моих чувствах к тебе</p>
+        </header>
+
+        <main class="main">
+            <section class="love-section">
+                <h2>Почему я люблю тебя</h2>
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <div class="reason-icon">😊</div>
+                        <h3>Твоя улыбка</h3>
+                        <p>Освещает мой мир и делает каждый день особенным</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-icon">💝</div>
+                        <h3>Твоя доброта</h3>
+                        <p>Ты всегда поддерживаешь меня и заботишься обо мне</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-icon">🌟</div>
+                        <h3>Твоя душа</h3>
+                        <p>Прекрасная и чистая, как утренняя роса</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-icon">🎵</div>
+                        <h3>Твой голос</h3>
+                        <p>Самый мелодичный звук, который я когда-либо слышал</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="rain-section">
+                <h2>Дождь любви</h2>
+                <p>Нажми на кнопку и увидишь, как сильно я тебя люблю!</p>
+                <button id="heart-rain-btn" class="heart-rain-btn">💕 Запустить дождь сердец 💕</button>
+                <div id="heart-container" class="heart-container"></div>
+            </section>
+
+            <section class="poem-section">
+                <h2>Стихотворение для тебя</h2>
+                <div class="poem">
+                    <p>Маша, солнце мое,</p>
+                    <p>Ты - мое вдохновение,</p>
+                    <p>Мое сердце бьется для тебя,</p>
+                    <p>Ты - мое предназначение.</p>
+                    <br>
+                    <p>Каждый взгляд твой - это чудо,</p>
+                    <p>Каждая улыбка - это рай,</p>
+                    <p>Без тебя я не могу дышать,</p>
+                    <p>Ты - мой свет, мой идеал.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>С любовью и нежностью ❤️</p>
+            <p>Навсегда твой</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
